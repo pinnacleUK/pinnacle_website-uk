@@ -1,0 +1,351 @@
+@import "tailwindcss";
+
+/*
+ * Themes. The active theme is set by THEME in lib/site.ts, which writes
+ * data-theme on <html>. Components only use these tokens, never raw hex values.
+ */
+
+:root,
+[data-theme="lime"] {
+  --ink: #0c1222;
+  --ink-2: #151d33;
+  --line-dark: #263052;
+  --accent: #c8f135;
+  --on-accent: #0c1222;
+  --accent-text-on-dark: #c8f135;
+  --soft: #b9a8ff;
+  --label: #5b46d6;
+  --paper: #f5f3ee;
+  --ink-3: #1a2440;
+  --line-dark-2: #3a4670;
+  --font-display: var(--font-bricolage), var(--font-dm-sans), system-ui, sans-serif;
+}
+
+[data-theme="red"] {
+  --ink: #0e1b36;
+  --ink-2: #16264a;
+  --line-dark: #2a3b63;
+  --accent: #d7263d;
+  --on-accent: #ffffff;
+  --accent-text-on-dark: #ff6a78;
+  --soft: #f2c9cf;
+  --label: #c41e3a;
+  --paper: #f5f3ee;
+  --ink-3: #1c2d55;
+  --line-dark-2: #3e5080;
+  --font-display: var(--font-fraunces), Georgia, serif;
+}
+
+[data-theme="gold"] {
+  --ink: #0e1b36;
+  --ink-2: #16264a;
+  --line-dark: #2a3b63;
+  --accent: #d4af5a;
+  --on-accent: #0e1b36;
+  --accent-text-on-dark: #d4af5a;
+  --soft: #f2c9cf;
+  --label: #c41e3a;
+  --paper: #f5f3ee;
+  --ink-3: #1c2d55;
+  --line-dark-2: #3e5080;
+  --font-display: var(--font-fraunces), Georgia, serif;
+}
+
+/* Theme-specific tints (info notes and scholarship figures). */
+:root,
+[data-theme="lime"] {
+  --note-bg: #eeeaff;
+  --note-text: #2e2280;
+  --highlight-text: #3f2fb0;
+}
+[data-theme="red"],
+[data-theme="gold"] {
+  --note-bg: #fbe9eb;
+  --note-text: #8a1426;
+  --highlight-text: #a3172f;
+}
+
+/* Neutrals shared by every theme (from the design reference). */
+:root {
+  --body: #33415f; /* secondary text on light backgrounds */
+  --muted: #4b5268; /* small print on light backgrounds */
+  --line: #e2e4ea; /* borders on light backgrounds */
+  --field: #c9cedb; /* form field borders */
+  --sand: #e9e6de; /* photo placeholders, quiet fills */
+  --on-dark: #c5cbda; /* body text on dark backgrounds */
+  --on-dark-muted: #8e97ad; /* small print on dark backgrounds */
+  --whatsapp: #1e7f45; /* floating WhatsApp button (white text passes AA) */
+  --error: #b3261e;
+  /* Visa countdown states: background / text pairs, all AA. */
+  --tone-past-bg: #eef0f5;
+  --tone-past-text: #0c1222;
+  --tone-urgent-bg: #ffe3e0;
+  --tone-urgent-text: #7a1408;
+  --tone-soon-bg: #fff1c9;
+  --tone-soon-text: #5e4300;
+  --tone-relaxed-bg: #e6f9c2;
+  --tone-relaxed-text: #2c4a00;
+  --focus: var(--label);
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-line-dark: var(--line-dark);
+  --color-ink-3: var(--ink-3);
+  --color-line-dark-2: var(--line-dark-2);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-text-on-dark: var(--accent-text-on-dark);
+  --color-soft: var(--soft);
+  --color-label: var(--label);
+  --color-paper: var(--paper);
+  --color-body: var(--body);
+  --color-line: var(--line);
+  --color-on-dark: var(--on-dark);
+  --color-on-dark-muted: var(--on-dark-muted);
+  --color-whatsapp: var(--whatsapp);
+  --color-muted: var(--muted);
+  --color-field: var(--field);
+  --color-sand: var(--sand);
+  --color-error: var(--error);
+  --color-note-bg: var(--note-bg);
+  --color-note-text: var(--note-text);
+  --color-highlight-text: var(--highlight-text);
+  --color-tone-past-bg: var(--tone-past-bg);
+  --color-tone-past-text: var(--tone-past-text);
+  --color-tone-urgent-bg: var(--tone-urgent-bg);
+  --color-tone-urgent-text: var(--tone-urgent-text);
+  --color-tone-soon-bg: var(--tone-soon-bg);
+  --color-tone-soon-text: var(--tone-soon-text);
+  --color-tone-relaxed-bg: var(--tone-relaxed-bg);
+  --color-tone-relaxed-text: var(--tone-relaxed-text);
+
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-display: var(--font-display);
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Keep anchored sections clear of the sticky header. */
+  scroll-padding-top: 6rem;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Dark sections switch the focus ring to the light accent. */
+.on-dark {
+  --focus: var(--accent-text-on-dark);
+}
+
+/* ---------- Animation loops (CSS keyframes, per CLAUDE.md) ---------- */
+
+@keyframes p-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--r, 0deg));
+  }
+  50% {
+    transform: translateY(-12px) rotate(var(--r, 0deg));
+  }
+}
+@keyframes p-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes p-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes p-marquee-reverse {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@keyframes p-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.8);
+    opacity: 0.3;
+  }
+}
+@keyframes p-tick {
+  0%,
+  26% {
+    transform: translateY(0);
+  }
+  33%,
+  59% {
+    transform: translateY(-1.1em);
+  }
+  66%,
+  92% {
+    transform: translateY(-2.2em);
+  }
+  100% {
+    transform: translateY(-3.3em);
+  }
+}
+
+@utility animate-float {
+  animation: p-float 5s ease-in-out infinite;
+}
+@utility animate-float-slow {
+  animation: p-float 6.5s ease-in-out infinite;
+  animation-delay: -2s;
+}
+@utility animate-spin-slow {
+  animation: p-spin 18s linear infinite;
+}
+@utility animate-marquee {
+  animation: p-marquee 30s linear infinite;
+}
+@utility animate-marquee-reverse {
+  animation: p-marquee-reverse 34s linear infinite;
+}
+@utility animate-pulse-dot {
+  animation: p-pulse 1.8s ease-in-out infinite;
+}
+@utility animate-tick {
+  animation: p-tick 7.5s cubic-bezier(0.7, 0, 0.2, 1) infinite;
+}
+
+/* Button hover shine from the design reference. */
+@utility shine {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -70%;
+    width: 45%;
+    height: 100%;
+    background: linear-gradient(100deg, transparent, rgb(255 255 255 / 0.6), transparent);
+    transform: skewX(-20deg);
+    transition: left 0.7s ease;
+    pointer-events: none;
+  }
+  &:hover {
+    transform: translateY(-2px);
+  }
+  &:hover::after {
+    left: 130%;
+  }
+}
+
+/* Highlighter underline behind a phrase. */
+@utility uline {
+  background-image: linear-gradient(var(--uline, var(--accent)), var(--uline, var(--accent)));
+  background-repeat: no-repeat;
+  background-size: 100% 0.32em;
+  background-position: 0 88%;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Faint grid on dark sections. */
+@utility grid-bg {
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Horizontal scroll-snap rail with hidden scrollbar. */
+@utility rail {
+  /* relative: keeps absolutely positioned children (e.g. sr-only text) clipped. */
+  position: relative;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  & > * {
+    scroll-snap-align: start;
+  }
+}
+
+/* Card lift on hover. */
+@utility lift {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 50px -28px rgb(12 18 34 / 0.55);
+  }
+}
+
+@keyframes p-pop {
+  from {
+    transform: scale(0.94);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@utility animate-pop {
+  animation: p-pop 0.45s cubic-bezier(0.2, 0.8, 0.2, 1.2) both;
+}
+
+/* Number inputs: hide spinners (students type grades). */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+button:not(:disabled),
+[role="button"]:not(:disabled) {
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rail {
+    scroll-behavior: auto;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

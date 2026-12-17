@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BPP University — Pinnacle Study Connect UK</title>
+<!-- design-canvas file: reference only, not runnable as-is -->
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0E1B36}a:hover{color:#C41E3A}
+select,input{font:inherit}
+.disp{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto}
+@keyframes pUp{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes pFloat{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(var(--r,0deg))}}
+@keyframes pSpin{to{transform:rotate(360deg)}}
+@keyframes pTick{0%,26%{transform:translateY(0)}33%,59%{transform:translateY(-1.1em)}66%,92%{transform:translateY(-2.2em)}100%{transform:translateY(-3.3em)}}
+@keyframes pMarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes pMarqR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes pPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.8);opacity:.3}}
+@keyframes pGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pReveal{from{opacity:0;transform:translateY(48px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes pPop{0%{transform:scale(.92);opacity:0}100%{transform:scale(1);opacity:1}}
+.up{animation:pUp .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}
+.float{animation:pFloat 5s ease-in-out infinite}
+.float2{animation:pFloat 6.5s ease-in-out infinite;animation-delay:-2s}
+.spin{animation:pSpin 18s linear infinite}
+.tick{animation:pTick 7.5s cubic-bezier(.7,0,.2,1) infinite}
+.marq{animation:pMarq 30s linear infinite}
+.marqR{animation:pMarqR 34s linear infinite}
+.pulse{animation:pPulse 1.8s ease-in-out infinite}
+.pop{animation:pPop .45s cubic-bezier(.2,.8,.2,1.2) both}
+.shine{position:relative;overflow:hidden;transition:transform .2s ease}
+.shine::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);transition:left .7s ease}
+.shine:hover{transform:translateY(-2px)}
+.shine:hover::after{left:130%}
+.lift{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.lift:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 28px 50px -28px rgba(12,18,34,.55)}
+.uni{transition:transform .25s ease,border-color .25s ease}
+.uni:hover{transform:translateY(-6px);border-color:var(--acc)!important}
+.rail{scrollbar-width:none;scroll-behavior:smooth;outline:none}.rail::-webkit-scrollbar{display:none}.rail:focus-visible{box-shadow:inset 0 0 0 2px var(--acc)}
+.svc{background:#FFFFFF;transition:background .25s ease,transform .25s ease}
+.svc:hover{background:var(--acc);transform:translateY(-6px)}
+.uline{background-image:linear-gradient(var(--acc),var(--acc));background-repeat:no-repeat;background-size:100% .32em;background-position:0 88%}
+.grid-bg{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px}
+@supports (animation-timeline: view()){
+.rv{animation:pReveal linear both;animation-timeline:view();animation-range:entry 0% cover 22%}
+.grow{transform-origin:left center;animation:pGrow linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
+}
+@media (prefers-reduced-motion: reduce){.up,.float,.float2,.spin,.tick,.marq,.marqR,.pulse,.pop,.rv,.grow{animation:none!important}.shine,.lift,.uni,.svc{transition:none}}
+</style>
+</helmet>
+<div style="--acc: {{accent}}; --ink: {{ink}}; font-family: 'DM Sans', system-ui, sans-serif; color: #0E1B36; background: #F5F3EE; min-height: 100vh; position: relative; overflow-x: hidden">
+<header style="position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,0.94); backdrop-filter: blur(12px); border-bottom: 1px solid #E2E4EA">
+<div style="max-width: 1240px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; justify-content: space-between">
+<a href="Main.dc.html" style="display: flex; align-items: center; text-decoration: none"><span style="display: block; width: 184px; height: 67px; overflow: hidden; position: relative; flex-shrink: 0"><img src="../assets/pinnacle-logo-full.png" alt="Pinnacle Study Connect UK" style="position: absolute; width: 249px; height: 249px; max-width: none; left: -32px; top: -94px"></span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 6px 26px; font-weight: 500; font-size: 15px">
+<a href="Main.dc.html" style="color: #33415F; text-decoration: none">Home</a>
+<a href="University.dc.html" style="color: #0E1B36; text-decoration: none; border-bottom: 2px solid var(--acc); padding-bottom: 4px">Universities</a>
+<a href="Eligibility.dc.html" style="color: #33415F; text-decoration: none">Check eligibility</a>
+<a href="Main.dc.html" style="color: #33415F; text-decoration: none">Contact</a>
+</nav>
+<a href="{{waGeneral}}" class="shine" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 999px; background: var(--acc); color: #0E1B36; font-weight: 700; text-decoration: none">WhatsApp us</a>
+</div>
+</header>
+
+<section class="grid-bg" style="background-color: var(--ink); color: #FFFFFF; position: relative; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; right: -140px; top: -120px; width: 480px; height: 480px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.08)"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 40px 24px 96px; display: flex; flex-direction: column; gap: 40px">
+<nav aria-label="Breadcrumb" class="up" style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: #8E97AD">
+<a href="Main.dc.html" style="color: #C5CBDA">Home</a><span aria-hidden="true">/</span><a href="Eligibility.dc.html" style="color: #C5CBDA">Universities</a><span aria-hidden="true">/</span><span style="color: #FFFFFF">BPP University</span>
+</nav>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 620px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div class="up d1" style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 7px 13px; border-radius: 999px; background: var(--acc); color: #0E1B36; font-size: 13px; font-weight: 700">Fastest start</span>
+<span style="padding: 7px 13px; border-radius: 999px; background: #F2C9CF; color: #0E1B36; font-size: 13px; font-weight: 700">Onshore &amp; Bangladesh</span>
+<span style="padding: 7px 13px; border-radius: 999px; background: rgba(255,255,255,0.08); color: #E3E6EF; font-size: 13px; font-weight: 700">London · Manchester</span>
+</div>
+<h1 class="disp up d2" style="margin: 0; font-weight: 800; font-size: clamp(52px, 7vw, 104px); line-height: 0.95; letter-spacing: -0.025em">BPP<br><span style="color: var(--acc)">University</span></h1>
+<p class="up d3" style="margin: 0; font-size: 20px; line-height: 1.55; color: #C5CBDA; max-width: 600px">Intakes every month, so you never have to wait long to start. A popular choice for students whose UK visa is ending soon.</p>
+<div class="up d4" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="{{waBpp}}" class="shine" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0 28px; border-radius: 14px; background: var(--acc); color: #0E1B36; font-weight: 700; font-size: 17px; text-decoration: none">Apply to BPP for free</a>
+<a href="#check" class="shine" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0 28px; border-radius: 14px; border: 1.5px solid rgba(255,255,255,0.35); color: #FFFFFF; font-weight: 700; font-size: 17px; text-decoration: none">Do I qualify?</a>
+</div>
+</div>
+<div class="up d3" style="flex: 0 1 380px; min-width: 0; position: relative">
+<div class="float" style="--r: -4deg; position: absolute; left: -22px; top: -22px; z-index: 2; padding: 10px 16px; border-radius: 12px; background: #FFFFFF; color: #0E1B36; font-weight: 700; font-size: 14px; box-shadow: 0 14px 30px -12px rgba(0,0,0,0.5)">Next intake: next month</div>
+<div style="height: 300px; border-radius: 28px; background: #16264A; border: 1.5px dashed #3E5080; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #8E97AD; font-size: 15px">Campus photo [ADD PHOTO, with permission]</div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Key facts" style="background: #F5F3EE">
+<div class="rv" style="max-width: 1240px; margin: -48px auto 0; padding: 0 24px; position: relative; z-index: 2">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 2px; border-radius: 24px; overflow: hidden; background: #E2E4EA; box-shadow: 0 30px 60px -30px rgba(12,18,34,0.45)">
+<sc-for list="{{facts}}" as="f" hint-placeholder-count="5">
+<div style="background: #FFFFFF; padding: 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1px; color: #C41E3A">{{f.label}}</span>
+<span class="disp" style="font-weight: 800; font-size: 28px; line-height: 1.05; letter-spacing: -0.02em">{{f.value}}</span>
+<span style="font-size: 14px; color: #4B5268">{{f.note}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section aria-label="Ways to study at BPP" style="background: #F5F3EE">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<h2 class="disp" style="margin: 0; font-weight: 800; font-size: clamp(36px, 4.2vw, 58px); line-height: 1; letter-spacing: -0.03em; max-width: 640px">Two ways in. <span class="uline">Pick yours.</span></h2>
+<div role="group" aria-label="Where are you applying from?" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 6px; border-radius: 16px; background: #FFFFFF; min-width: 340px">
+<button type="button" onClick="{{showUK}}" aria-pressed="{{isUK}}" style="{{ukTab}}">I'm in the UK</button>
+<button type="button" onClick="{{showBD}}" aria-pressed="{{isBD}}" style="{{bdTab}}">From Bangladesh</button>
+</div>
+</div>
+
+<sc-if value="{{isUK}}" hint-placeholder-val="{{ true }}">
+<div class="pop" style="display: flex; flex-wrap: wrap; gap: 18px">
+<div style="flex: 2 1 560px; min-width: 0; padding: 34px; border-radius: 28px; background: #0E1B36; color: #FFFFFF; display: flex; flex-direction: column; gap: 18px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.4px; color: var(--acc)">FOR STUDENTS ALREADY IN THE UK</span>
+<h3 class="disp" style="margin: 0; font-weight: 800; font-size: 34px; line-height: 1.05; letter-spacing: -0.02em">Switch to BPP before your visa runs out</h3>
+<p style="margin: 0; color: #C5CBDA; line-height: 1.6; font-size: 17px">BPP takes new students every month at its London and Manchester campuses. Most onshore applicants don't need an interview, and fees can be paid in instalments.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 6px">
+<div style="padding: 18px; border-radius: 16px; background: #16264A"><div style="font-size: 13px; color: #8E97AD">Tuition fee</div><div style="font-weight: 700; font-size: 19px">£11,500 / £12,500</div></div>
+<div style="padding: 18px; border-radius: 16px; background: #16264A"><div style="font-size: 13px; color: #8E97AD">Deposit</div><div style="font-weight: 700; font-size: 19px">£3,000</div></div>
+<div style="padding: 18px; border-radius: 16px; background: #16264A"><div style="font-size: 13px; color: #8E97AD">Course length</div><div style="font-weight: 700; font-size: 19px">Up to 18 months</div></div>
+<div style="padding: 18px; border-radius: 16px; background: #16264A"><div style="font-size: 13px; color: #8E97AD">Visa (approx.)</div><div style="font-weight: 700; font-size: 19px; color: var(--acc)">22 months</div></div>
+</div>
+</div>
+<div style="flex: 1 1 300px; padding: 30px; border-radius: 28px; background: var(--acc); display: flex; flex-direction: column; gap: 14px">
+<h3 class="disp" style="margin: 0; font-weight: 800; font-size: 26px; line-height: 1.1; letter-spacing: -0.02em">Visa ending soon?</h3>
+<p style="margin: 0; line-height: 1.55">Send us your visa end date and we'll tell you which BPP intake you can still make.</p>
+<a href="{{waUK}}" class="shine" style="margin-top: auto; display: inline-flex; justify-content: center; align-items: center; min-height: 52px; border-radius: 14px; background: #0E1B36; color: #FFFFFF; font-weight: 700; text-decoration: none">Check my intake</a>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{isBD}}" hint-placeholder-val="{{ false }}">
+<div class="pop" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px">
+<sc-for list="{{levels}}" as="lv" hint-placeholder-count="2">
+<div style="{{lv.box}}">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 1.4px; color: #C41E3A">{{lv.kicker}}</span>
+<h3 class="disp" style="margin: 0; font-weight: 800; font-size: 30px; line-height: 1.05; letter-spacing: -0.02em">{{lv.title}}</h3>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{lv.rows}}" as="r" hint-placeholder-count="6">
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid #E2E4EA"><span style="color: #4B5268">{{r.k}}</span><span style="font-weight: 700; text-align: right">{{r.v}}</span></div>
+</sc-for>
+</div>
+</div>
+</sc-for>
+<div style="padding: 30px; border-radius: 28px; background: #F2C9CF; display: flex; flex-direction: column; gap: 14px">
+<span class="disp" style="font-weight: 800; font-size: 54px; line-height: 0.9; letter-spacing: -0.03em">£4,000</span>
+<p style="margin: 0; font-weight: 500; line-height: 1.5">Scholarships of up to £4,000 for eligible students. Tuition from £19,000.</p>
+<a href="{{waBD}}" class="shine" style="margin-top: auto; display: inline-flex; justify-content: center; align-items: center; min-height: 52px; border-radius: 14px; background: #0E1B36; color: #FFFFFF; font-weight: 700; text-decoration: none">Ask about scholarships</a>
+</div>
+</div>
+</sc-if>
+</div>
+</section>
+
+<section id="check" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div class="rv" style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 1.5px; color: #C41E3A">QUICK CHECK</span>
+<h2 class="disp" style="margin: 0; font-weight: 800; font-size: clamp(36px, 4.2vw, 56px); line-height: 1; letter-spacing: -0.03em">Could you get into <span class="uline">BPP?</span></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #3A4157">For applicants from Bangladesh. Enter your grades for an instant guide. A counsellor confirms everything before you apply.</p>
+</div>
+<div class="rv" style="flex: 1 1 480px; min-width: 0; padding: 30px; border-radius: 28px; background: #0E1B36; color: #FFFFFF; display: flex; flex-direction: column; gap: 16px">
+<div role="group" aria-label="Level of study" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 12px; background: #16264A">
+<button type="button" onClick="{{qPG}}" aria-pressed="{{qIsPG}}" style="{{qPGBtn}}">Master's</button>
+<button type="button" onClick="{{qUG}}" aria-pressed="{{qIsUG}}" style="{{qUGBtn}}">Bachelor's</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="b-gpa" style="font-size: 14px; font-weight: 700; color: #C5CBDA">{{qLabel}}</label><input id="b-gpa" type="number" step="0.01" min="0" max="5" value="{{qGpa}}" onChange="{{onQGpa}}" style="min-height: 50px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #2A3B63; background: #16264A; color: #FFFFFF; font-size: 17px"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="b-ielts" style="font-size: 14px; font-weight: 700; color: #C5CBDA">IELTS overall</label>
+<select id="b-ielts" value="{{qIelts}}" onChange="{{onQIelts}}" style="min-height: 50px; padding: 0 12px; border-radius: 12px; border: 1.5px solid #2A3B63; background: #16264A; color: #FFFFFF; font-size: 17px">
+<option value="">Not taken yet</option><option value="5.5">5.5</option><option value="6">6.0</option><option value="6.5">6.5</option><option value="7">7.0 or above</option>
+</select></div>
+</div>
+<sc-if value="{{qHas}}" hint-placeholder-val="{{ false }}">
+<div class="pop" style="{{qBox}}"><span class="disp" style="font-weight: 800; font-size: 26px; letter-spacing: -0.02em">{{qTitle}}</span><span style="line-height: 1.5">{{qText}}</span></div>
+</sc-if>
+<a href="{{waBD}}" class="shine" style="display: inline-flex; justify-content: center; align-items: center; min-height: 52px; border-radius: 14px; background: var(--acc); color: #0E1B36; font-weight: 700; text-decoration: none">Get a counsellor to confirm</a>
+</div>
+</div>
+</section>
+
+<section aria-label="How to apply" style="background: #F5F3EE">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 class="disp rv" style="margin: 0; font-weight: 800; font-size: clamp(36px, 4.2vw, 56px); line-height: 1; letter-spacing: -0.03em">Applying to BPP with us</h2>
+<ol class="rv" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<sc-for list="{{steps}}" as="st" hint-placeholder-count="4">
+<li class="lift" style="padding: 26px; border-radius: 24px; background: #FFFFFF; display: flex; flex-direction: column; gap: 12px">
+<span class="disp" style="{{st.dot}}">{{st.n}}</span>
+<span class="disp" style="font-weight: 800; font-size: 21px; letter-spacing: -0.01em">{{st.t}}</span>
+<span style="color: #4B5268; line-height: 1.5">{{st.d}}</span>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+
+<section aria-label="Popular courses and similar universities" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div class="rv" style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 18px">
+<h2 class="disp" style="margin: 0; font-weight: 800; font-size: 38px; line-height: 1.05; letter-spacing: -0.02em">Popular courses</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span style="padding: 12px 18px; border-radius: 999px; border: 1.5px solid #E2E4EA; font-weight: 500">[Course 1]</span>
+<span style="padding: 12px 18px; border-radius: 999px; border: 1.5px solid #E2E4EA; font-weight: 500">[Course 2]</span>
+<span style="padding: 12px 18px; border-radius: 999px; border: 1.5px solid #E2E4EA; font-weight: 500">[Course 3]</span>
+<span style="padding: 12px 18px; border-radius: 999px; border: 1.5px solid #E2E4EA; font-weight: 500">[Course 4]</span>
+</div>
+<p style="margin: 0; color: #4B5268; font-size: 14px">Add the courses Pinnacle most often places students on.</p>
+</div>
+<div class="rv" style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 18px">
+<h2 class="disp" style="margin: 0; font-weight: 800; font-size: 38px; line-height: 1.05; letter-spacing: -0.02em">You might also like</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px">
+<a href="Eligibility.dc.html" class="lift" style="padding: 22px; border-radius: 20px; background: #F5F3EE; text-decoration: none; display: flex; flex-direction: column; gap: 6px"><span class="disp" style="font-weight: 800; font-size: 20px">The University of Law</span><span style="color: #4B5268; font-size: 14px">Longest visa · Jan / Feb</span></a>
+<a href="Eligibility.dc.html" class="lift" style="padding: 22px; border-radius: 20px; background: #F5F3EE; text-decoration: none; display: flex; flex-direction: column; gap: 6px"><span class="disp" style="font-weight: 800; font-size: 20px">Arden University</span><span style="color: #4B5268; font-size: 14px">Lowest fees · Nov / Feb</span></a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="grid-bg" style="background-color: var(--ink); color: #FFFFFF">
+<div class="rv" style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: center">
+<h2 class="disp" style="margin: 0; flex: 1 1 520px; font-weight: 800; font-size: clamp(40px, 5vw, 68px); line-height: 0.98; letter-spacing: -0.02em">Start at BPP <span style="color: var(--acc)">next month.</span></h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="{{waBpp}}" class="shine" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0 28px; border-radius: 14px; background: var(--acc); color: #0E1B36; font-weight: 700; font-size: 17px; text-decoration: none">WhatsApp +44 7417 482204</a>
+<a href="Eligibility.dc.html" class="shine" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0 28px; border-radius: 14px; border: 1.5px solid rgba(255,255,255,0.35); color: #FFFFFF; font-weight: 700; font-size: 17px; text-decoration: none">Compare all universities</a>
+</div>
+</div>
+<p style="max-width: 1240px; margin: 0 auto; padding: 0 24px 40px; font-size: 14px; color: #8E97AD">Fees, deposits, intakes and requirements are set by BPP University and UK immigration rules and can change. Last updated [DATE]. Always confirm with us before applying.</p>
+</section>
+<footer style="background: var(--ink); color: #C5CBDA; overflow: hidden">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="align-self: flex-start; margin-bottom: 8px; padding: 12px 16px; border-radius: 16px; background: #FFFFFF"><span style="display: block; width: 200px; height: 73px; overflow: hidden; position: relative; flex-shrink: 0"><img src="../assets/pinnacle-logo-full.png" alt="Pinnacle Study Connect UK" style="position: absolute; width: 270px; height: 270px; max-width: none; left: -35px; top: -103px"></span></span></span>
+<span style="line-height: 1.5">Part of Pinnacle Consultancy Group, Bangladesh.</span>
+<span style="font-size: 14px; color: #8E97AD">Company No. [COMPANY NO.] · ICO [ICO NO.]</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-weight: 700; color: #FFFFFF">Visit us</span>
+<span>112 Malvern Road</span><span>London E11 3DL</span><span>Opening hours: [ADD HOURS]</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-weight: 700; color: #FFFFFF">Contact</span>
+<a href="tel:+447417482204" style="color: #C5CBDA">+44 7417 482204 (WhatsApp)</a>
+<a href="tel:+447359854166" style="color: #C5CBDA">+44 7359 854166</a>
+<a href="mailto:info@pinnaclestudyconnect.co.uk" style="color: #C5CBDA">info@pinnaclestudyconnect.co.uk</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-weight: 700; color: #FFFFFF">Follow</span>
+<a href="https://www.facebook.com/profile.php?id=61573345442962" style="color: #C5CBDA">Facebook</a>
+<a href="https://www.instagram.com/pinnaclestudyconnectuk" style="color: #C5CBDA">Instagram</a>
+<a href="https://pinnacle-bd.com" style="color: #C5CBDA">Pinnacle Consultancy Group</a>
+</div>
+</div>
+<div aria-hidden="true" class="disp" style="font-weight: 800; font-size: clamp(64px, 13vw, 200px); line-height: 0.85; letter-spacing: -0.03em; color: #16264A; white-space: nowrap">Pinnacle UK</div>
+<div style="border-top: 1px solid rgba(197,203,218,0.2); padding-top: 20px; font-size: 14px; line-height: 1.5; color: #8E97AD">© 2026 Pinnacle Study Connect UK. University fees, deposits, intakes and visa durations can change; always confirm details with us before applying.</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#D4AF5A","options":["#D4AF5A","#E2C17A","#C9A24A"],"section":"Brand"},"ink":{"editor":"color","default":"#0E1B36","options":["#0E1B36","#13234A","#0A1428"],"section":"Brand"},"$preview":{"width":1440,"height":5200}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'uk', lvl: 'pg', gpa: '', ielts: '' };
+  }
+  renderVals() {
+    const s = this.state;
+    const accent = this.props.accent ?? '#D4AF5A';
+    const ink = this.props.ink ?? '#0E1B36';
+    const wa = (m) => 'https://wa.me/447417482204?text=' + encodeURIComponent(m);
+    const tab = (on) => 'min-height: 48px; border: 0; border-radius: 11px; font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; transition: background .2s; ' + (on ? 'background: #0E1B36; color: #FFFFFF' : 'background: transparent; color: #3A4157');
+    const seg = (on) => 'min-height: 44px; border: 0; border-radius: 9px; font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; ' + (on ? 'background: ' + accent + '; color: #0E1B36' : 'background: transparent; color: #C5CBDA');
+    const isPG = s.lvl === 'pg';
+    const minG = isPG ? 2.4 : 4.5, minI = isPG ? 6.5 : 6.0;
+    const g = parseFloat(s.gpa), i = s.ielts === '' ? null : parseFloat(s.ielts);
+    const qHas = !isNaN(g);
+    let qTitle = '', qText = '', tone = '';
+    if (qHas) {
+      if (g < minG) { qTitle = 'Not quite yet'; tone = 'background: #FFE3E0; color: #7A1408'; qText = 'BPP usually asks for ' + (isPG ? 'a CGPA of ' : 'an HSC GPA of ') + minG.toFixed(2) + '. Other universities or a foundation route may suit you. Ask us.'; }
+      else if (i === null) { qTitle = 'Your grades look good'; tone = 'background: #FFF1C9; color: #5E4300'; qText = 'You also need IELTS ' + minI.toFixed(1) + ' overall, or PTE or OIETC instead. We can help you choose a test.'; }
+      else if (i < minI) { qTitle = 'Close!'; tone = 'background: #FFF1C9; color: #5E4300'; qText = 'Your grades are fine, but BPP usually asks for IELTS ' + minI.toFixed(1) + ' overall. Ask us about other English test options.'; }
+      else { qTitle = 'You look eligible'; tone = 'background: #E6F9C2; color: #2C4A00'; qText = 'Your grades and IELTS meet BPP\u2019s usual minimum. Message us and we\u2019ll confirm and start your application.'; }
+    }
+    const row = (k, v) => ({ k: k, v: v });
+    const lvBox = 'padding: 30px; border-radius: 28px; background: #FFFFFF; display: flex; flex-direction: column; gap: 14px';
+    const dots = [accent, '#F2C9CF', '#FFFFFF', accent];
+    const steps = [['1', 'Free consultation', 'Tell us your situation by WhatsApp, phone or at our office.'], ['2', 'Documents', 'We check your documents and prepare your application.'], ['3', 'Offer & deposit', 'Receive your offer, then pay your deposit to BPP.'], ['4', 'CAS & visa', 'We guide you through your CAS and visa application.']].map((d, k) => ({ n: d[0], t: d[1], d: d[2], dot: 'width: 56px; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 24px; border: 3px solid #0E1B36; transform: rotate(' + (k % 2 ? 4 : -4) + 'deg); background: ' + dots[k] }));
+    return {
+      accent: accent, ink: ink,
+      waGeneral: wa('Hi Pinnacle, I would like free advice about BPP University.'),
+      waBpp: wa('Hi Pinnacle, I would like to apply to BPP University. Can you help?'),
+      waUK: wa('Hi Pinnacle, I am in the UK and my visa ends on [date]. Which BPP intake can I still make?'),
+      waBD: wa('Hi Pinnacle, I am applying from Bangladesh for a ' + (isPG ? "master's" : "bachelor's") + ' at BPP University. My ' + (isPG ? 'CGPA' : 'HSC GPA') + ' is ' + (s.gpa || '?') + ' and IELTS ' + (s.ielts || 'not taken yet') + '. Can you check my eligibility?'),
+      facts: [
+        { label: 'INTAKES', value: 'Every month', note: 'Start without long waits' },
+        { label: 'CAMPUSES', value: 'London & Manchester', note: 'City-centre locations' },
+        { label: 'ONSHORE FEE', value: 'From £11,500', note: '£3,000 deposit' },
+        { label: 'VISA (APPROX.)', value: '22 months', note: 'For onshore students' },
+        { label: 'SCHOLARSHIP', value: 'Up to £4,000', note: 'Applicants from Bangladesh' }
+      ],
+      isUK: s.tab === 'uk', isBD: s.tab === 'bd', ukTab: tab(s.tab === 'uk'), bdTab: tab(s.tab === 'bd'),
+      showUK: () => this.setState({ tab: 'uk' }), showBD: () => this.setState({ tab: 'bd' }),
+      levels: [
+        { kicker: 'BACHELOR\u2019S', title: 'Undergraduate', box: lvBox, rows: [row('HSC GPA', '4.50 out of 5'), row('IELTS', '6.0 overall, 5.5 each'), row('PTE', '64 overall, 59 each'), row('OIETC', '6 overall, 5 each'), row('Study gap', 'Up to 2\u20133 years'), row('Deposit', 'Full payment')] },
+        { kicker: 'MASTER\u2019S', title: 'Postgraduate', box: lvBox, rows: [row('Bachelor CGPA', '2.40 out of 4 (55%)'), row('IELTS', '6.5 overall, 6.0 each'), row('PTE', '70 overall, 64 each'), row('OIETC', '7 overall, 6 each'), row('Study gap', 'Any gap considered'), row('Deposit', '60% of tuition')] }
+      ],
+      qIsPG: isPG, qIsUG: !isPG, qPGBtn: seg(isPG), qUGBtn: seg(!isPG),
+      qPG: () => this.setState({ lvl: 'pg', gpa: '' }), qUG: () => this.setState({ lvl: 'ug', gpa: '' }),
+      qLabel: isPG ? 'Bachelor CGPA (out of 4)' : 'HSC GPA (out of 5)',
+      qGpa: s.gpa, qIelts: s.ielts,
+      onQGpa: (e) => this.setState({ gpa: e.target.value }), onQIelts: (e) => this.setState({ ielts: e.target.value }),
+      qHas: qHas, qTitle: qTitle, qText: qText,
+      qBox: 'display: flex; flex-direction: column; gap: 6px; padding: 18px; border-radius: 16px; ' + tone,
+      steps: steps
+    };
+  }
+}
+</script>
+</body>
+</html>

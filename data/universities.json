@@ -1,0 +1,854 @@
+{
+  "_notes": [
+    "Source: client sheet 'BD Entry Requirements For 2027' (applicants from Bangladesh) and October 2026 Facebook posts (onshore offers).",
+    "A guide only. Intakes marked 'TBC' were already past in the sheet and must be confirmed before launch.",
+    "maxStudyGapYears: number of years, 'any' = any gap accepted, null = not stated (ask).",
+    "Internal-only sheet fields (Sylhet restrictions, CAS method, interview type, CAS deposit, excluded BD universities) are deliberately NOT included and must never be published.",
+    "ULaw new PG offer (Dec 2026, via Kampus): £2,000 CAS deposit, no compliance interview, £10,000 1-year PG, £11,000 2-year PG with professional practice — confirm before using."
+  ],
+  "lastUpdated": "[DATE]",
+  "onshoreOffers": [
+    {
+      "slug": "bpp-university",
+      "name": "BPP University",
+      "tag": "Fastest start",
+      "cities": [
+        "London",
+        "Manchester"
+      ],
+      "tuitionFee": "£11,500 / £12,500",
+      "deposit": "£3,000",
+      "intakes": "Every month",
+      "visaMonthsApprox": 22,
+      "courseLength": "12–18 months"
+    },
+    {
+      "slug": "the-university-of-law",
+      "name": "The University of Law",
+      "tag": "Longest visa",
+      "cities": [
+        "London",
+        "Birmingham",
+        "Manchester",
+        "Leeds"
+      ],
+      "tuitionFee": "£11,000",
+      "deposit": "£2,000",
+      "intakes": "Jan / Feb",
+      "visaMonthsApprox": 28,
+      "courseLength": "24 months"
+    },
+    {
+      "slug": "arden-university",
+      "name": "Arden University",
+      "tag": "Lowest fees",
+      "cities": [
+        "[CONFIRM]"
+      ],
+      "tuitionFee": "£8,500 / £9,500",
+      "deposit": "£2,000",
+      "intakes": "Nov / Feb",
+      "visaMonthsApprox": 16,
+      "courseLength": "[CONFIRM]"
+    }
+  ],
+  "bangladeshEntry": [
+    {
+      "slug": "bpp-university",
+      "name": "BPP University",
+      "intake": "Monthly",
+      "undergraduate": {
+        "minHscGpa": 4.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 3
+      },
+      "postgraduate": {
+        "minCgpa": 2.4,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "£19,000",
+      "scholarship": "Up to £4,000"
+    },
+    {
+      "slug": "london-south-bank-university",
+      "name": "London South Bank University",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": 3.8,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 4
+      },
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "£14,500–£18,900",
+      "scholarship": "Up to £4,000"
+    },
+    {
+      "slug": "university-of-greenwich",
+      "name": "University of Greenwich",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": 4.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 6
+      },
+      "tuitionFee": "Ask us",
+      "scholarship": "Up to £3,000"
+    },
+    {
+      "slug": "university-of-hull-london",
+      "name": "University of Hull, London",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 10
+      },
+      "tuitionFee": "£17,000",
+      "scholarship": "£2,000"
+    },
+    {
+      "slug": "aston-university-london",
+      "name": "Aston University London",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.6,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 10
+      },
+      "tuitionFee": "£23,500",
+      "scholarship": "Up to £8,000"
+    },
+    {
+      "slug": "regent-college-london",
+      "name": "Regent College London",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "£17,500",
+      "scholarship": "£5,000"
+    },
+    {
+      "slug": "university-of-bedfordshire",
+      "name": "University of Bedfordshire",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": 4.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 4
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "£16,800",
+      "scholarship": "Up to £3,000"
+    },
+    {
+      "slug": "the-university-of-law",
+      "name": "The University of Law",
+      "intake": "Feb 2027",
+      "undergraduate": {
+        "minHscGpa": 5.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "£18,500",
+      "scholarship": "£3,000"
+    },
+    {
+      "slug": "aston-university-birmingham",
+      "name": "Aston University Birmingham",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.6,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "£24,000–£25,000",
+      "scholarship": "Up to £5,000"
+    },
+    {
+      "slug": "cardiff-metropolitan-university",
+      "name": "Cardiff Metropolitan University",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "£17,600",
+      "scholarship": "£2,000–£2,500"
+    },
+    {
+      "slug": "university-of-brighton",
+      "name": "University of Brighton",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "Ask us",
+      "scholarship": "Up to £2,000"
+    },
+    {
+      "slug": "university-of-chester",
+      "name": "University of Chester",
+      "intake": "Sep 2027",
+      "undergraduate": {
+        "minHscGpa": 4.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 9
+      },
+      "tuitionFee": "£14,500–£15,000",
+      "scholarship": "£2,250"
+    },
+    {
+      "slug": "university-of-gloucestershire",
+      "name": "University of Gloucestershire",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": 4.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 3
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "£17,425",
+      "scholarship": "£5,000"
+    },
+    {
+      "slug": "uws-london",
+      "name": "UWS London",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": 3.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 2.6,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "£15,500",
+      "scholarship": "£1,500"
+    },
+    {
+      "slug": "university-of-huddersfield-london",
+      "name": "University of Huddersfield London",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "£15,000–£16,000",
+      "scholarship": "£4,000"
+    },
+    {
+      "slug": "aberystwyth-university",
+      "name": "Aberystwyth University",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": 5.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 3
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "From £14,300",
+      "scholarship": "£3,000"
+    },
+    {
+      "slug": "glasgow-caledonian-university",
+      "name": "Glasgow Caledonian University",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "£15,500–£18,500",
+      "scholarship": "Up to £3,500"
+    },
+    {
+      "slug": "university-of-hertfordshire",
+      "name": "University of Hertfordshire",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": 4.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 6
+      },
+      "tuitionFee": "£16,450",
+      "scholarship": "£3,000"
+    },
+    {
+      "slug": "buckinghamshire-new-university",
+      "name": "Buckinghamshire New University",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.7,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 10
+      },
+      "tuitionFee": "£16,280",
+      "scholarship": "£3,000"
+    },
+    {
+      "slug": "university-of-east-london",
+      "name": "University of East London",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": 4.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 3
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 4
+      },
+      "tuitionFee": "£16,020",
+      "scholarship": "£2,500"
+    },
+    {
+      "slug": "university-of-south-wales",
+      "name": "University of South Wales",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": 4.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 10
+      },
+      "tuitionFee": "From £15,500",
+      "scholarship": "£2,500"
+    },
+    {
+      "slug": "canterbury-christ-church-university",
+      "name": "Canterbury Christ Church University",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "£17,000",
+      "scholarship": "£1,500"
+    },
+    {
+      "slug": "university-of-bradford",
+      "name": "University of Bradford",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "£20,538–£25,338",
+      "scholarship": "£5,000"
+    },
+    {
+      "slug": "university-of-hull",
+      "name": "University of Hull",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "Ask us",
+      "scholarship": "£2,000"
+    },
+    {
+      "slug": "keele-university",
+      "name": "Keele University",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": null,
+        "minIelts": 6.0,
+        "requirementText": "60% + 2-year bachelor",
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "Ask us",
+      "scholarship": "Ask us"
+    },
+    {
+      "slug": "university-of-essex",
+      "name": "University of Essex",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 3
+      },
+      "tuitionFee": "£20,000",
+      "scholarship": "£2,000"
+    },
+    {
+      "slug": "falmouth-university",
+      "name": "Falmouth University",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "Ask us",
+      "scholarship": "Ask us"
+    },
+    {
+      "slug": "bishop-grosseteste-university",
+      "name": "Bishop Grosseteste University",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": 3.5,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 7
+      },
+      "tuitionFee": "£16,000",
+      "scholarship": "Ask us"
+    },
+    {
+      "slug": "birmingham-city-university",
+      "name": "Birmingham City University",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": null,
+        "minIelts": 6.0,
+        "requirementText": "60% in HSC + 2-year UG",
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 10
+      },
+      "tuitionFee": "£18,600",
+      "scholarship": "Ask us"
+    },
+    {
+      "slug": "manchester-metropolitan-university",
+      "name": "Manchester Metropolitan University",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "From £19,000",
+      "scholarship": "Ask us"
+    },
+    {
+      "slug": "university-of-east-anglia",
+      "name": "University of East Anglia",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": 3.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "postgraduate": {
+        "minCgpa": 2.7,
+        "minIelts": null,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "Ask us",
+      "scholarship": "Ask us"
+    },
+    {
+      "slug": "university-of-worcester",
+      "name": "University of Worcester",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": 5.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "Ask us",
+      "scholarship": "£3,000"
+    },
+    {
+      "slug": "arts-university-plymouth",
+      "name": "Arts University Plymouth",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": null,
+        "minIelts": 6.0,
+        "requirementText": "70% in HSC",
+        "maxStudyGapYears": null
+      },
+      "postgraduate": {
+        "minCgpa": null,
+        "minIelts": 6.5,
+        "requirementText": "55% in bachelor",
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "£17,250",
+      "scholarship": "Ask us"
+    },
+    {
+      "slug": "university-of-wolverhampton",
+      "name": "University of Wolverhampton",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": 4.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 10
+      },
+      "tuitionFee": "£15,950",
+      "scholarship": "£1,000"
+    },
+    {
+      "slug": "university-college-birmingham",
+      "name": "University College Birmingham",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": 3.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "£14,500",
+      "scholarship": "Up to £3,000"
+    },
+    {
+      "slug": "ravensbourne-university",
+      "name": "Ravensbourne University",
+      "intake": "TBC",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 8
+      },
+      "tuitionFee": "£16,000",
+      "scholarship": "£2,000"
+    },
+    {
+      "slug": "wrexham-university",
+      "name": "Wrexham University",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": 4.5,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 7
+      },
+      "tuitionFee": "From £13,500",
+      "scholarship": "£1,500"
+    },
+    {
+      "slug": "university-of-wales-trinity-saint-david",
+      "name": "University of Wales Trinity Saint David",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": null,
+        "minIelts": 6.0,
+        "requirementText": "HSC + 2-year bachelor",
+        "maxStudyGapYears": null
+      },
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "£13,800",
+      "scholarship": "£3,000"
+    },
+    {
+      "slug": "teesside-university",
+      "name": "Teesside University",
+      "intake": "TBC",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.7,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": null
+      },
+      "tuitionFee": "£15,000",
+      "scholarship": "Ask us"
+    },
+    {
+      "slug": "university-of-roehampton",
+      "name": "University of Roehampton",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": null,
+        "minIelts": 6.0,
+        "requirementText": "70% in HSC",
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "Ask us",
+      "scholarship": "£2,500"
+    },
+    {
+      "slug": "de-montfort-university",
+      "name": "De Montfort University",
+      "intake": "TBC",
+      "undergraduate": {
+        "minHscGpa": 5.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 3
+      },
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "From £17,000",
+      "scholarship": "Up to £3,500"
+    },
+    {
+      "slug": "university-of-lancashire",
+      "name": "University of Lancashire",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 10
+      },
+      "tuitionFee": "£14,500",
+      "scholarship": "£1,000"
+    },
+    {
+      "slug": "university-of-westminster",
+      "name": "University of Westminster",
+      "intake": "TBC",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "From £15,000",
+      "scholarship": "£2,500"
+    },
+    {
+      "slug": "ulster-university-london-birmingham-manchester",
+      "name": "Ulster University (London, Birmingham, Manchester)",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "From £12,000",
+      "scholarship": "15%"
+    },
+    {
+      "slug": "northumbria-university",
+      "name": "Northumbria University",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.5,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": "any"
+      },
+      "tuitionFee": "From £20,950",
+      "scholarship": "£5,000"
+    },
+    {
+      "slug": "abertay-university",
+      "name": "Abertay University",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.6,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 4
+      },
+      "tuitionFee": "£16,500",
+      "scholarship": "Ask us"
+    },
+    {
+      "slug": "university-of-west-london",
+      "name": "University of West London",
+      "intake": "Jan 2027",
+      "undergraduate": null,
+      "postgraduate": {
+        "minCgpa": 2.75,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 10
+      },
+      "tuitionFee": "£10,000–£12,000",
+      "scholarship": "Up to £5,000"
+    },
+    {
+      "slug": "anglia-ruskin-university-london",
+      "name": "Anglia Ruskin University London",
+      "intake": "Jan 2027",
+      "undergraduate": {
+        "minHscGpa": 4.0,
+        "minIelts": 6.0,
+        "requirementText": null,
+        "maxStudyGapYears": 2
+      },
+      "postgraduate": {
+        "minCgpa": 3.0,
+        "minIelts": 6.5,
+        "requirementText": null,
+        "maxStudyGapYears": 5
+      },
+      "tuitionFee": "£17,700",
+      "scholarship": "£4,000"
+    }
+  ]
+}

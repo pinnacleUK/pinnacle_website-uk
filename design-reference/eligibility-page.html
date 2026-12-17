@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Check your eligibility — Pinnacle Study Connect UK</title>
+<!-- design-canvas file: reference only, not runnable as-is -->
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0E1B36}a:hover{color:#C41E3A}
+select,input{font:inherit}
+.disp{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto}
+@keyframes pUp{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes pFloat{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(var(--r,0deg))}}
+@keyframes pSpin{to{transform:rotate(360deg)}}
+@keyframes pTick{0%,26%{transform:translateY(0)}33%,59%{transform:translateY(-1.1em)}66%,92%{transform:translateY(-2.2em)}100%{transform:translateY(-3.3em)}}
+@keyframes pMarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes pMarqR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes pPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.8);opacity:.3}}
+@keyframes pGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pReveal{from{opacity:0;transform:translateY(48px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes pPop{0%{transform:scale(.92);opacity:0}100%{transform:scale(1);opacity:1}}
+.up{animation:pUp .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}
+.float{animation:pFloat 5s ease-in-out infinite}
+.float2{animation:pFloat 6.5s ease-in-out infinite;animation-delay:-2s}
+.spin{animation:pSpin 18s linear infinite}
+.tick{animation:pTick 7.5s cubic-bezier(.7,0,.2,1) infinite}
+.marq{animation:pMarq 30s linear infinite}
+.marqR{animation:pMarqR 34s linear infinite}
+.pulse{animation:pPulse 1.8s ease-in-out infinite}
+.pop{animation:pPop .45s cubic-bezier(.2,.8,.2,1.2) both}
+.shine{position:relative;overflow:hidden;transition:transform .2s ease}
+.shine::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);transition:left .7s ease}
+.shine:hover{transform:translateY(-2px)}
+.shine:hover::after{left:130%}
+.lift{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.lift:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 28px 50px -28px rgba(12,18,34,.55)}
+.uni{transition:transform .25s ease,border-color .25s ease}
+.uni:hover{transform:translateY(-6px);border-color:var(--acc)!important}
+.rail{scrollbar-width:none;scroll-behavior:smooth;outline:none}.rail::-webkit-scrollbar{display:none}.rail:focus-visible{box-shadow:inset 0 0 0 2px var(--acc)}
+.svc{background:#FFFFFF;transition:background .25s ease,transform .25s ease}
+.svc:hover{background:var(--acc);transform:translateY(-6px)}
+.uline{background-image:linear-gradient(var(--acc),var(--acc));background-repeat:no-repeat;background-size:100% .32em;background-position:0 88%}
+.grid-bg{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px}
+@supports (animation-timeline: view()){
+.rv{animation:pReveal linear both;animation-timeline:view();animation-range:entry 0% cover 22%}
+.grow{transform-origin:left center;animation:pGrow linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
+}
+@media (prefers-reduced-motion: reduce){.up,.float,.float2,.spin,.tick,.marq,.marqR,.pulse,.pop,.rv,.grow{animation:none!important}.shine,.lift,.uni,.svc{transition:none}}
+</style>
+</helmet>
+<div style="--acc: {{accent}}; --ink: {{ink}}; font-family: 'DM Sans', system-ui, sans-serif; color: #0E1B36; background: #F5F3EE; min-height: 100vh; position: relative; overflow-x: clip">
+<header style="position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,0.94); backdrop-filter: blur(12px); border-bottom: 1px solid #E2E4EA">
+<div style="max-width: 1240px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; justify-content: space-between">
+<a href="Main.dc.html" style="display: flex; align-items: center; text-decoration: none"><span style="display: block; width: 184px; height: 67px; overflow: hidden; position: relative; flex-shrink: 0"><img src="../assets/pinnacle-logo-full.png" alt="Pinnacle Study Connect UK" style="position: absolute; width: 249px; height: 249px; max-width: none; left: -32px; top: -94px"></span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 6px 26px; font-weight: 500; font-size: 15px">
+<a href="Main.dc.html" style="color: #33415F; text-decoration: none">Home</a>
+<a href="University.dc.html" style="color: #33415F; text-decoration: none">Universities</a>
+<a href="Eligibility.dc.html" style="color: #0E1B36; text-decoration: none; border-bottom: 2px solid var(--acc); padding-bottom: 4px">Check eligibility</a>
+<a href="Main.dc.html" style="color: #33415F; text-decoration: none">Contact</a>
+</nav>
+<a href="{{waGeneral}}" class="shine" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 999px; background: var(--acc); color: #0E1B36; font-weight: 700; text-decoration: none">WhatsApp us</a>
+</div>
+</header>
+
+<section class="grid-bg" style="background-color: var(--ink); color: #FFFFFF; position: relative; overflow: hidden">
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 40px 24px 72px; display: flex; flex-direction: column; gap: 32px">
+<nav aria-label="Breadcrumb" class="up" style="display: flex; gap: 8px; font-size: 14px; color: #8E97AD"><a href="Main.dc.html" style="color: #C5CBDA">Home</a><span aria-hidden="true">/</span><span style="color: #FFFFFF">Check eligibility</span></nav>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end">
+<div style="flex: 1 1 640px; display: flex; flex-direction: column; gap: 18px">
+<h1 class="disp up d1" style="margin: 0; font-weight: 800; font-size: clamp(48px, 6.4vw, 92px); line-height: 0.98; letter-spacing: -0.025em">Where do you<br><span style="color: var(--acc)">qualify?</span></h1>
+<p class="up d2" style="margin: 0; font-size: 20px; line-height: 1.55; color: #C5CBDA; max-width: 600px">49 UK universities, one quick check. Enter your grades and see where you can apply for 2027, with fees and scholarships.</p>
+</div>
+<div class="up d3 disp" style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-weight: 800; font-size: clamp(88px, 10vw, 140px); line-height: 0.8; letter-spacing: -0.03em; color: var(--acc)">{{count}}</span>
+<span style="font-weight: 700; font-size: 20px; color: #C5CBDA; max-width: 150px; line-height: 1.2">{{countLabel}}</span>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Your details" style="background: #F5F3EE; position: sticky; top: 88px; z-index: 20; border-bottom: 1px solid #E2E4EA">
+<div style="max-width: 1240px; margin: 0 auto; padding: 18px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; align-items: end">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span id="e-lvl" style="font-size: 13px; font-weight: 700; color: #3A4157">Level</span>
+<div role="group" aria-labelledby="e-lvl" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 12px; background: #FFFFFF; border: 1.5px solid #E2E4EA">
+<button type="button" onClick="{{setPG}}" aria-pressed="{{isPG}}" style="{{pgBtn}}">Master's</button>
+<button type="button" onClick="{{setUG}}" aria-pressed="{{isUG}}" style="{{ugBtn}}">Bachelor's</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="e-gpa" style="font-size: 13px; font-weight: 700; color: #3A4157">{{gpaLabel}}</label><input id="e-gpa" type="number" step="0.01" min="0" max="5" placeholder="{{gpaPh}}" value="{{gpa}}" onChange="{{onGpa}}" style="min-height: 48px; padding: 0 12px; border-radius: 12px; border: 1.5px solid #C9CEDB; background: #FFFFFF; font-size: 16px"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="e-ielts" style="font-size: 13px; font-weight: 700; color: #3A4157">IELTS overall</label>
+<select id="e-ielts" value="{{ielts}}" onChange="{{onIelts}}" style="min-height: 48px; padding: 0 10px; border-radius: 12px; border: 1.5px solid #C9CEDB; background: #FFFFFF; font-size: 16px"><option value="">Not taken yet</option><option value="5.5">5.5</option><option value="6">6.0</option><option value="6.5">6.5</option><option value="7">7.0 or above</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="e-gap" style="font-size: 13px; font-weight: 700; color: #3A4157">Study gap</label>
+<select id="e-gap" value="{{gap}}" onChange="{{onGap}}" style="min-height: 48px; padding: 0 10px; border-radius: 12px; border: 1.5px solid #C9CEDB; background: #FFFFFF; font-size: 16px"><option value="0">No gap</option><option value="1">1 year</option><option value="2">2 years</option><option value="3">3 years</option><option value="4">4 years</option><option value="5">5 years</option><option value="7">6 to 8 years</option><option value="10">9 to 10 years</option><option value="11">More than 10 years</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="e-intake" style="font-size: 13px; font-weight: 700; color: #3A4157">Intake</label>
+<select id="e-intake" value="{{intake}}" onChange="{{onIntake}}" style="min-height: 48px; padding: 0 10px; border-radius: 12px; border: 1.5px solid #C9CEDB; background: #FFFFFF; font-size: 16px"><option value="">Any intake</option><option value="Monthly">Monthly</option><option value="Jan 2027">January 2027</option><option value="Feb 2027">February 2027</option><option value="Sep 2027">September 2027</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="e-sort" style="font-size: 13px; font-weight: 700; color: #3A4157">Sort by</label>
+<select id="e-sort" value="{{sort}}" onChange="{{onSort}}" style="min-height: 48px; padding: 0 10px; border-radius: 12px; border: 1.5px solid #C9CEDB; background: #FFFFFF; font-size: 16px"><option value="grade">Easiest entry first</option><option value="fee">Lowest fee first</option><option value="name">A to Z</option></select></div>
+</div>
+</section>
+
+<section aria-label="Results" style="background: #F5F3EE">
+<div style="max-width: 1240px; margin: 0 auto; padding: 36px 24px 96px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<div style="position: relative; flex: 1 1 320px; max-width: 420px">
+<label for="e-search" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search universities</label>
+<input id="e-search" type="search" placeholder="Search a university or city" value="{{search}}" onChange="{{onSearch}}" style="width: 100%; box-sizing: border-box; min-height: 50px; padding: 0 16px 0 46px; border-radius: 999px; border: 1.5px solid #C9CEDB; background: #FFFFFF; font-size: 16px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4B5268" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; left: 16px; top: 15px"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+</div>
+<button type="button" onClick="{{reset}}" style="min-height: 46px; padding: 0 18px; border-radius: 999px; border: 1.5px solid #0E1B36; background: transparent; font: inherit; font-weight: 700; cursor: pointer">Reset</button>
+</div>
+<sc-if value="{{noIelts}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; padding: 14px 18px; border-radius: 14px; background: #FBE9EB; color: #8A1426; font-weight: 500; line-height: 1.5">No IELTS yet? Many universities also accept PTE, Duolingo, OIETC or other English tests. We'll tell you which one fits.</p>
+</sc-if>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px">
+<sc-for list="{{shown}}" as="m" hint-placeholder-count="12">
+<article class="uni" style="display: flex; flex-direction: column; gap: 14px; padding: 22px; border-radius: 22px; background: #FFFFFF; border: 1.5px solid transparent">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px">
+<h2 class="disp" style="margin: 0; font-weight: 800; font-size: 20px; line-height: 1.15; letter-spacing: -0.01em">{{m.name}}</h2>
+<span style="{{m.chip}}">{{m.intake}}</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; font-size: 14px">
+<div><div style="color: #4B5268">Minimum grade</div><div style="font-weight: 700">{{m.req}}</div></div>
+<div><div style="color: #4B5268">IELTS</div><div style="font-weight: 700">{{m.ieltsReq}}</div></div>
+<div><div style="color: #4B5268">Tuition fee</div><div style="font-weight: 700">{{m.fee}}</div></div>
+<div><div style="color: #4B5268">Scholarship</div><div style="font-weight: 700; color: #A3172F">{{m.schol}}</div></div>
+</div>
+<div style="margin-top: auto; display: flex; gap: 8px">
+<sc-if value="{{m.hasPage}}" hint-placeholder-val="{{ false }}">
+<a href="University.dc.html" style="flex: 1; display: inline-flex; justify-content: center; align-items: center; min-height: 46px; border-radius: 12px; border: 1.5px solid #0E1B36; color: #0E1B36; font-weight: 700; font-size: 15px; text-decoration: none">View page</a>
+</sc-if>
+<a href="{{m.wa}}" style="flex: 1; display: inline-flex; justify-content: center; align-items: center; min-height: 46px; border-radius: 12px; background: #0E1B36; color: #FFFFFF; font-weight: 700; font-size: 15px; text-decoration: none">Check eligibility</a>
+</div>
+</article>
+</sc-for>
+</div>
+<sc-if value="{{hasMore}}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{more}}" class="shine" style="align-self: center; min-height: 54px; padding: 0 30px; border-radius: 14px; border: 0; background: #0E1B36; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer">{{moreLabel}}</button>
+</sc-if>
+<sc-if value="{{none}}" hint-placeholder-val="{{ false }}">
+<div style="padding: 32px; border-radius: 22px; background: #FFFFFF; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<span style="font-size: 18px; line-height: 1.5; max-width: 640px">No exact match on these details, but there are often other routes, such as foundation or pre-master's courses. Message us and we'll find yours.</span>
+<a href="{{waGeneral}}" class="shine" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 12px; background: var(--acc); color: #0E1B36; font-weight: 700; text-decoration: none">Ask a counsellor</a>
+</div>
+</sc-if>
+<p style="margin: 0; font-size: 14px; color: #4B5268; line-height: 1.5">A guide only, based on entry requirements for applicants from Bangladesh for 2027. Requirements vary by course and change often, and some universities have extra conditions. We confirm everything before you apply. Last updated [DATE].</p>
+</div>
+</section>
+
+<section class="grid-bg" style="background-color: var(--ink); color: #FFFFFF">
+<div class="rv" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: center">
+<h2 class="disp" style="margin: 0; flex: 1 1 520px; font-weight: 800; font-size: clamp(38px, 4.6vw, 64px); line-height: 0.98; letter-spacing: -0.02em">Found your match? <span style="color: var(--acc)">Let's apply.</span></h2>
+<a href="{{waShortlist}}" class="shine" style="display: inline-flex; align-items: center; min-height: 58px; padding: 0 28px; border-radius: 14px; background: var(--acc); color: #0E1B36; font-weight: 700; font-size: 17px; text-decoration: none">Send my results on WhatsApp</a>
+</div>
+</section>
+<footer style="background: var(--ink); color: #C5CBDA; overflow: hidden">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="align-self: flex-start; margin-bottom: 8px; padding: 12px 16px; border-radius: 16px; background: #FFFFFF"><span style="display: block; width: 200px; height: 73px; overflow: hidden; position: relative; flex-shrink: 0"><img src="../assets/pinnacle-logo-full.png" alt="Pinnacle Study Connect UK" style="position: absolute; width: 270px; height: 270px; max-width: none; left: -35px; top: -103px"></span></span></span>
+<span style="line-height: 1.5">Part of Pinnacle Consultancy Group, Bangladesh.</span>
+<span style="font-size: 14px; color: #8E97AD">Company No. [COMPANY NO.] · ICO [ICO NO.]</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-weight: 700; color: #FFFFFF">Visit us</span>
+<span>112 Malvern Road</span><span>London E11 3DL</span><span>Opening hours: [ADD HOURS]</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-weight: 700; color: #FFFFFF">Contact</span>
+<a href="tel:+447417482204" style="color: #C5CBDA">+44 7417 482204 (WhatsApp)</a>
+<a href="tel:+447359854166" style="color: #C5CBDA">+44 7359 854166</a>
+<a href="mailto:info@pinnaclestudyconnect.co.uk" style="color: #C5CBDA">info@pinnaclestudyconnect.co.uk</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-weight: 700; color: #FFFFFF">Follow</span>
+<a href="https://www.facebook.com/profile.php?id=61573345442962" style="color: #C5CBDA">Facebook</a>
+<a href="https://www.instagram.com/pinnaclestudyconnectuk" style="color: #C5CBDA">Instagram</a>
+<a href="https://pinnacle-bd.com" style="color: #C5CBDA">Pinnacle Consultancy Group</a>
+</div>
+</div>
+<div aria-hidden="true" class="disp" style="font-weight: 800; font-size: clamp(64px, 13vw, 200px); line-height: 0.85; letter-spacing: -0.03em; color: #16264A; white-space: nowrap">Pinnacle UK</div>
+<div style="border-top: 1px solid rgba(197,203,218,0.2); padding-top: 20px; font-size: 14px; line-height: 1.5; color: #8E97AD">© 2026 Pinnacle Study Connect UK. University fees, deposits, intakes and visa durations can change; always confirm details with us before applying.</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#D4AF5A","options":["#D4AF5A","#E2C17A","#C9A24A"],"section":"Brand"},"ink":{"editor":"color","default":"#0E1B36","options":["#0E1B36","#13234A","#0A1428"],"section":"Brand"},"$preview":{"width":1440,"height":3400}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { level: 'pg', gpa: '', ielts: '', gap: '0', intake: '', sort: 'grade', search: '', limit: 12 };
+  }
+  renderVals() {
+    const s = this.state;
+    const accent = this.props.accent ?? '#D4AF5A';
+    const ink = this.props.ink ?? '#0E1B36';
+    const wa = (m) => 'https://wa.me/447417482204?text=' + encodeURIComponent(m);
+    const UNI = [
+      ['BPP University', 'Monthly', 4.5, 6.0, null, 2.4, 6.5, null, 3, 99, '£19,000', 'Up to £4,000'],
+      ['London South Bank University', 'Jan 2027', 3.8, 6.0, null, 2.5, 6.5, null, 4, 99, '£14,500–£18,900', 'Up to £4,000'],
+      ['University of Greenwich', 'Jan 2027', 4.0, 6.0, null, 2.75, 6.5, null, 2, 6, 'Ask us', 'Up to £3,000'],
+      ['University of Hull, London', 'Jan 2027', null, null, 'PG only', 2.5, 6.0, null, null, 10, '£17,000', '£2,000'],
+      ['Aston University London', 'Jan 2027', null, null, 'PG only', 2.6, 6.0, null, null, 10, '£23,500', 'Up to £8,000'],
+      ['Regent College London', 'Jan 2027', null, null, 'PG only', 3.0, 6.0, null, null, 99, '£17,500', '£5,000'],
+      ['University of Bedfordshire', 'Jan 2027', 4.0, 6.0, null, 2.75, 6.0, null, 4, 99, '£16,800', 'Up to £3,000'],
+      ['The University of Law', 'Feb 2027', 5.0, 6.0, null, 3.0, 6.5, null, 2, 5, '£18,500', '£3,000'],
+      ['Aston University Birmingham', 'Jan 2027', null, null, 'PG only', 2.6, 6.5, null, null, null, '£24,000–£25,000', 'Up to £5,000'],
+      ['Cardiff Metropolitan University', 'Jan 2027', null, null, 'PG only', 2.5, 6.0, null, null, 5, '£17,600', '£2,000–£2,500'],
+      ['University of Brighton', 'Jan 2027', null, null, 'PG only', 2.75, 6.5, null, null, 99, 'Ask us', 'Up to £2,000'],
+      ['University of Chester', 'Sep 2027', 4.5, 6.0, null, 2.75, 6.5, null, 2, 9, '£14,500–£15,000', '£2,250'],
+      ['University of Gloucestershire', 'Jan 2027', 4.5, 6.0, null, 2.75, 6.0, null, 3, 99, '£17,425', '£5,000'],
+      ['UWS London', 'Jan 2027', 3.5, 6.0, null, 2.6, 6.0, null, 2, 99, '£15,500', '£1,500'],
+      ['University of Huddersfield London', 'Jan 2027', null, null, 'PG only', 2.75, 6.0, null, null, 5, '£15,000–£16,000', '£4,000'],
+      ['Aberystwyth University', 'TBC', 5.0, 6.0, null, 2.75, 6.0, null, 3, null, 'From £14,300', '£3,000'],
+      ['Glasgow Caledonian University', 'Jan 2027', null, null, 'PG only', 3.0, 6.0, null, null, 99, '£15,500–£18,500', 'Up to £3,500'],
+      ['University of Hertfordshire', 'Jan 2027', 4.0, 6.0, null, 2.5, 6.5, null, 2, 6, '£16,450', '£3,000'],
+      ['Buckinghamshire New University', 'Jan 2027', null, null, 'PG only', 2.7, 6.5, null, null, 10, '£16,280', '£3,000'],
+      ['University of East London', 'Jan 2027', 4.5, 6.0, null, 2.75, 6.5, null, 3, 4, '£16,020', '£2,500'],
+      ['University of South Wales', 'Jan 2027', 4.0, 6.0, null, 3.0, 6.0, null, 2, 10, 'From £15,500', '£2,500'],
+      ['Canterbury Christ Church University', 'Jan 2027', null, null, 'PG only', 2.5, 6.0, null, null, 5, '£17,000', '£1,500'],
+      ['University of Bradford', 'Jan 2027', null, null, 'PG only', 2.5, 6.0, null, null, 5, '£20,538–£25,338', '£5,000'],
+      ['University of Hull', 'Jan 2027', null, null, 'PG only', 2.5, 6.5, null, null, null, 'Ask us', '£2,000'],
+      ['Keele University', 'Jan 2027', null, 6.0, '60% + 2-year bachelor', 3.0, 6.5, null, 2, 5, 'Ask us', 'Ask us'],
+      ['University of Essex', 'Jan 2027', null, null, 'PG only', 2.75, 6.0, null, null, 3, '£20,000', '£2,000'],
+      ['Falmouth University', 'Jan 2027', null, null, 'PG only', 3.0, 6.5, null, null, null, 'Ask us', 'Ask us'],
+      ['Bishop Grosseteste University', 'TBC', 3.5, 6.5, null, 2.75, 6.5, null, null, 7, '£16,000', 'Ask us'],
+      ['Birmingham City University', 'TBC', null, 6.0, '60% in HSC + 2-year UG', 2.75, 6.0, null, 2, 10, '£18,600', 'Ask us'],
+      ['Manchester Metropolitan University', 'Jan 2027', null, null, 'PG only', 2.75, 6.5, null, null, null, 'From £19,000', 'Ask us'],
+      ['University of East Anglia', 'TBC', 3.5, 6.0, null, 2.7, null, null, null, null, 'Ask us', 'Ask us'],
+      ['University of Worcester', 'TBC', 5.0, 6.0, null, 3.0, 6.5, null, null, null, 'Ask us', '£3,000'],
+      ['Arts University Plymouth', 'TBC', null, 6.0, '70% in HSC', null, 6.5, '55% in bachelor', null, null, '£17,250', 'Ask us'],
+      ['University of Wolverhampton', 'TBC', 4.0, 6.0, null, 2.75, 6.5, null, 2, 10, '£15,950', '£1,000'],
+      ['University College Birmingham', 'TBC', 3.5, 6.0, null, 3.0, 6.0, null, 2, 5, '£14,500', 'Up to £3,000'],
+      ['Ravensbourne University', 'TBC', null, null, 'PG only', 2.5, 6.0, null, null, 8, '£16,000', '£2,000'],
+      ['Wrexham University', 'TBC', 4.5, 6.0, null, 2.75, 6.0, null, 2, 7, 'From £13,500', '£1,500'],
+      ['University of Wales Trinity Saint David', 'Jan 2027', null, 6.0, 'HSC + 2-year bachelor', 2.75, 6.0, null, null, null, '£13,800', '£3,000'],
+      ['Teesside University', 'TBC', null, null, 'PG only', 2.7, 6.0, null, null, null, '£15,000', 'Ask us'],
+      ['University of Roehampton', 'TBC', null, 6.0, '70% in HSC', 2.5, 6.5, null, 2, 5, 'Ask us', '£2,500'],
+      ['De Montfort University', 'TBC', 5.0, 6.0, null, 3.0, 6.0, null, 3, 5, 'From £17,000', 'Up to £3,500'],
+      ['University of Lancashire', 'Jan 2027', null, null, 'PG only', 2.75, 6.0, null, null, 10, '£14,500', '£1,000'],
+      ['University of Westminster', 'TBC', null, null, 'PG only', 3.0, 6.5, null, null, 5, 'From £15,000', '£2,500'],
+      ['Ulster University (London, Birmingham, Manchester)', 'Jan 2027', null, null, 'PG only', 3.0, 6.0, null, null, 99, 'From £12,000', '15%'],
+      ['Northumbria University', 'Jan 2027', null, null, 'PG only', 2.5, 6.5, null, null, 99, 'From £20,950', '£5,000'],
+      ['Abertay University', 'Jan 2027', null, null, 'PG only', 2.6, 6.0, null, null, 4, '£16,500', 'Ask us'],
+      ['University of West London', 'Jan 2027', null, null, 'PG only', 2.75, 6.5, null, null, 10, '£10,000–£12,000', 'Up to £5,000'],
+      ['Anglia Ruskin University London', 'Jan 2027', 4.0, 6.0, null, 3.0, 6.5, null, 2, 5, '£17,700', '£4,000']
+    ];
+    const isPG = s.level === 'pg';
+    const myGpa = parseFloat(s.gpa), myIelts = s.ielts === '' ? null : parseFloat(s.ielts), myGap = parseInt(s.gap, 10);
+    const term = s.search.trim().toLowerCase();
+    const feeNum = (f) => { const m = String(f).replace(/,/g, '').match(/\d+/); return m ? parseInt(m[0], 10) : 1e9; };
+    let list = UNI.filter((u) => isPG ? (u[5] !== null || u[7] !== null) : (u[2] !== null || u[4] !== null)).filter((u) => {
+      const minG = isPG ? u[5] : u[2], minI = isPG ? u[6] : u[3], maxGap = isPG ? u[9] : u[8];
+      if (!isNaN(myGpa) && minG !== null && myGpa < minG) return false;
+      if (myIelts !== null && minI !== null && myIelts < minI) return false;
+      if (maxGap !== null && maxGap !== 99 && myGap > maxGap) return false;
+      if (s.intake && u[1] !== s.intake) return false;
+      if (term && u[0].toLowerCase().indexOf(term) === -1) return false;
+      return true;
+    });
+    list.sort((a, b) => {
+      if (s.sort === 'fee') return feeNum(a[10]) - feeNum(b[10]);
+      if (s.sort === 'name') return a[0].localeCompare(b[0]);
+      return ((isPG ? a[5] : a[2]) || 99) - ((isPG ? b[5] : b[2]) || 99);
+    });
+    const cards = list.map((u) => {
+      const minG = isPG ? u[5] : u[2], txt = isPG ? u[7] : u[4], minI = isPG ? u[6] : u[3];
+      const hot = u[1] === 'Monthly' || u[1] === 'Jan 2027';
+      return {
+        name: u[0], intake: u[1], fee: u[10], schol: u[11], hasPage: u[0] === 'BPP University',
+        chip: 'flex-shrink: 0; padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; ' + (hot ? 'background: ' + accent + '; color: #0E1B36' : 'background: #0E1B36; color: #FFFFFF'),
+        req: minG !== null ? (isPG ? 'CGPA ' + minG.toFixed(2) : 'HSC GPA ' + minG.toFixed(2)) : (txt || 'Ask us'),
+        ieltsReq: minI !== null ? minI.toFixed(1) + ' overall' : 'Ask us',
+        wa: wa('Hi Pinnacle, I am applying from Bangladesh for a ' + (isPG ? "master's" : "bachelor's") + ' at ' + u[0] + '. My ' + (isPG ? 'CGPA' : 'HSC GPA') + ' is ' + (s.gpa || '?') + ' and IELTS ' + (s.ielts || 'not taken yet') + '. Can you check my eligibility?')
+      };
+    });
+    const set = (k) => (e) => this.setState({ [k]: e.target.value, limit: 12 });
+    const seg = (on) => 'min-height: 40px; border: 0; border-radius: 9px; font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; ' + (on ? 'background: #0E1B36; color: #FFFFFF' : 'background: transparent; color: #3A4157');
+    const shortlist = cards.slice(0, 5).map((c) => c.name).join(', ');
+    return {
+      accent: accent, ink: ink,
+      waGeneral: wa('Hi Pinnacle, I would like help finding a UK university.'),
+      waShortlist: wa('Hi Pinnacle, I used your eligibility checker (' + (isPG ? "master's" : "bachelor's") + ', ' + (isPG ? 'CGPA ' : 'HSC GPA ') + (s.gpa || '?') + ', IELTS ' + (s.ielts || 'not taken yet') + '). My matches include: ' + (shortlist || 'none yet') + '. Can you help me apply?'),
+      count: cards.length, countLabel: cards.length === 1 ? 'university matches you' : 'universities match you',
+      isPG: isPG, isUG: !isPG, pgBtn: seg(isPG), ugBtn: seg(!isPG),
+      setPG: () => this.setState({ level: 'pg', gpa: '', limit: 12 }), setUG: () => this.setState({ level: 'ug', gpa: '', limit: 12 }),
+      gpaLabel: isPG ? 'CGPA (out of 4)' : 'HSC GPA (out of 5)', gpaPh: isPG ? 'e.g. 3.10' : 'e.g. 4.50',
+      gpa: s.gpa, ielts: s.ielts, gap: s.gap, intake: s.intake, sort: s.sort, search: s.search,
+      onGpa: set('gpa'), onIelts: set('ielts'), onGap: set('gap'), onIntake: set('intake'), onSort: set('sort'), onSearch: set('search'),
+      reset: () => this.setState({ gpa: '', ielts: '', gap: '0', intake: '', sort: 'grade', search: '', limit: 12 }),
+      noIelts: s.ielts === '',
+      shown: cards.slice(0, s.limit), hasMore: cards.length > s.limit, none: cards.length === 0,
+      moreLabel: 'Show more (' + (cards.length - s.limit) + ' left)',
+      more: () => this.setState({ limit: this.state.limit + 12 })
+    };
+  }
+}
+</script>
+</body>
+</html>
