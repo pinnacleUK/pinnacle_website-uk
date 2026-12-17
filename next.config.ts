@@ -8,15 +8,11 @@ const nextConfig: NextConfig = {
     // Facebook post images (Phase 5 feed).
     remotePatterns: [{ protocol: "https", hostname: "**.fbcdn.net" }],
   },
+  // Pin the project root for file tracing (standalone output on the host).
+  outputFileTracingRoot: import.meta.dirname,
   turbopack: {
     // Pin the project root (a stray lockfile in the user folder confuses detection).
     root: import.meta.dirname,
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
   },
 };
 

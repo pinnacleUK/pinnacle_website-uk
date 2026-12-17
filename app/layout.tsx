@@ -54,8 +54,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
           <FloatingWhatsApp />
         </MotionProvider>
-        {/* Cookieless page-view counts (active on Vercel only). */}
-        <Analytics />
+        {/* Cookieless page-view counts. Only on Vercel: elsewhere the script 404s. */}
+        {process.env.VERCEL && <Analytics />}
       </body>
     </html>
   );

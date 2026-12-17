@@ -39,6 +39,12 @@ Edit `data/universities.json` and update `lastUpdated`. `npm test` checks the fi
 ## Switching theme
 Change `THEME` in `lib/site.ts` to `"lime"`, `"red"` or `"gold"`. The colours live in `app/globals.css` under `[data-theme]`.
 
+## Build notes
+`npm run build` uses webpack (`next build --webpack`), and Tailwind runs as a PostCSS plugin (`postcss.config.mjs`). Turbopack's production build starts worker processes that connect over 127.0.0.1, and some hosts (e.g. Hostinger) block that, so the build failed there. `npm run dev` still uses Turbopack.
+
+## Deploying to Hostinger
+In hPanel go to Websites → Add Website → "Push your code, we host it", connect GitHub and pick this repo (branch `main`, Node 22, preset Next.js, output `.next`). Fill in or delete each key Hostinger reads from `.env.example`; at least `NEXT_PUBLIC_SITE_URL` and `NEXT_PUBLIC_WHATSAPP_NUMBER`. Every push to `main` redeploys.
+
 ## Deploying to Vercel
 1. Push the repo to GitHub and import it in Vercel. The framework preset is detected automatically.
 2. Add the environment variables above (Production and Preview), with `NEXT_PUBLIC_SITE_URL` set to the live domain.
